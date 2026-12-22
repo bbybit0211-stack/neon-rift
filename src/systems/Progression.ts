@@ -1,0 +1,1 @@
+export class Progression { xp=0;level=1;next=30;coins=0;kills=0;addXp(amount:number){this.xp+=amount;let leveled=false;while(this.xp>=this.next){this.xp-=this.next;this.level++;this.next=Math.round(this.next*1.35);leveled=true;}return leveled;} }
