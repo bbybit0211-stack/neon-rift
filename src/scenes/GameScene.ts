@@ -3,7 +3,6 @@ import { Progression } from '../systems/Progression';
 
 type Enemy = Phaser.GameObjects.Arc & { hp:number; speed:number; boss:boolean };
 export class GameScene extends Phaser.Scene {
- private player!:Phaser.Physics.Arcade.ArcadePhysicsCallback; 
  private avatar!:Phaser.GameObjects.Arc;
  private cursors!:Phaser.Types.Input.Keyboard.CursorKeys;
  private keys!:Record<string,Phaser.Input.Keyboard.Key>;
